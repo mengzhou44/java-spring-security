@@ -1,0 +1,92 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid #e0e0e0;
+  background: #fafafa;
+}
+
+.header__brand a {
+  font-weight: 600;
+  color: #111;
+  text-decoration: none;
+}
+
+.header__brand a:hover {
+  text-decoration: underline;
+}
+
+.header__nav {
+  display: flex;
+  gap: 1rem;
+  flex: 1;
+}
+
+.header__nav a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+.header__nav a:hover {
+  text-decoration: underline;
+}
+
+.header__auth {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header__muted {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.header__email {
+  font-size: 0.9rem;
+  color: #333;
+  max-width: 14rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.header__login {
+  display: inline-block;
+  padding: 0.4rem 0.85rem;
+  background: #1a73e8;
+  color: #fff !important;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.header__login:hover {
+  background: #1557b0;
+}
+
+.header__logout {
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.header__logout:hover {
+  background: #f0f0f0;
+}
+
+.main {
+  flex: 1;
+  padding: 1.5rem 1.25rem;
+  max-width: 42rem;
+}

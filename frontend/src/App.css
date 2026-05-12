@@ -1,0 +1,14 @@
+.page h1 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem;
+}
+
+.page p {
+  line-height: 1.5;
+  color: #333;
+}
+
+.page a {
+  color: #1a73e8;
+}
